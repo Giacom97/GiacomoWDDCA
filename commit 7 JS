@@ -1,0 +1,15 @@
+const form = document.getElementById('newsletter-form');
+
+if (form) {
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const emailInput = document.getElementById('email-input');
+    const feedback = document.getElementById('feedback-msg');
+    
+    feedback.textContent = `Thanks for subscribing, ${emailInput.value}!`;
+    feedback.style.color = '#4ADE80'; 
+    
+    emailInput.value = ''; 
+  });
+}
