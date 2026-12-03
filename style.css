@@ -1,0 +1,262 @@
+
+/* Global reset to ensure padding and borders are included in element width and height */
+*{
+	box-sizing: border-box;
+}
+
+/* Changes navbar background color on hover */
+.container:hover{
+	background-color: #8E1523 ;
+}
+
+/* Flexbox layout for the horizontal navigation menu */
+.container ul{
+	display: flex;
+	gap: 10px;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+/* Styling and smooth transition for navigation list items */
+.container li{
+	padding: 10px 20px;
+	border-radius: 40px;
+	transition: 0.3s;
+}
+
+/* Highlights navigation items on hover */
+.stl:hover li{
+	background-color: #CE4F2F;
+	border-radius: 40px;
+}
+
+/* Changes link text color to black when hovering over the navbar */
+.container:hover a {
+	color: black;
+}
+
+/* Default styling for navigation links */
+.container a{
+	text-decoration: none;
+	color: white;
+	transition: 0.5s;
+}
+
+/* Intro content container with side by side layout */
+.container2 {
+	display: flex;
+	gap: 40px;
+	justify-content: center;
+	padding: 6px 20px 24px 20px;
+	background: #C2410C;
+	text-align: left;
+	color: white;
+	font-family: Arial, sans-serif;
+	margin-top: 0;
+}
+
+/* Removes outer margin from .stl inside .container2 */
+.container2 .stl{
+	margin: 0;
+}
+
+/* Text block container inside the intro section */
+.sut {
+	max-width: 570px;
+	padding: 0;
+	margin-top: 30px;
+}
+
+/* Centers the intro image horizontally */
+.sut2 {
+	display: flex;
+	justify-content: center;
+}
+
+/* Responsive sizing for the intro image */
+.sut2 img{
+	display: block;
+	width: 500px;
+	max-width: 100%;
+	height: auto;
+
+}
+
+/* Removes top margin from headings inside .sut */
+.sut h2{
+	margin-top: 0px;
+}
+
+/* Sizing and spacing for left aligned section images */
+.sut3 img {
+	display: block;
+	width: 800px;
+	max-width: 100%;
+	height: 400px;
+	padding-left: 50px;
+	padding-top: 80px;
+}
+
+/* Removes default browser margin from the body */
+body {
+	margin: 0;
+}
+
+/* Main header styling */
+header {
+	font-family: Arial, sans-serif;
+	background-color: #C2410C;
+	color: white;
+	height: auto;
+	padding: 20px;
+	transition: 0.5s;
+}
+
+/* Main title banner styling */
+.main{
+	font-family: Arial, sans-serif;
+	background-color: #C2410C;
+	color: white;
+	height: auto;
+	padding: 20px 20px 6px 20px;
+}
+
+/* Removes bottom margin from the main h1 title */
+.main h1{
+	margin-bottom: 0px;
+}
+
+/* Centered content container with max-width constraint */
+.stl{
+	max-width: 1150px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Flex container for alternating text and image sections */
+.mnp {
+	display: flex;
+	gap: 0;
+	padding: 6px 20px 24px 20px;
+	text-align: left;
+	font-family: Arial, sans-serif;
+	margin-top: 0;
+}
+
+/* Utility class for centered vertical flex layout */
+.stl-row2 {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: left;
+	gap: 20px;
+}
+
+/* Wrapper to center and constrain main page sections */
+.page-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Reusable width-constrained container */
+.wd {
+	max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Text block styling for the main informational sections */
+.ngm {
+	max-width: 1150px;
+    margin: 0 auto;
+    padding: 0 40px;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color: white;
+}
+
+/* Sizing and spacing for right-aligned section images */
+.sut4 img{
+	display: block;
+	width: 600px;
+	max-width: 100%;
+	height: 400px;
+	padding-top: 30px;
+}
+
+/* Fixed dark gradient background overlay for the main content area */
+.back {
+	background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("US.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+	background-position-x: center;
+  color: #FFFFFF;
+}
+
+/* Semi-transparent dark footer container for the newsletter */
+.newsletter-footer {
+  background-color: rgba(15, 23, 42, 0.85);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 50px;
+  font-family: sans-serif;
+}
+
+/* Newsletter heading styling */
+.newsletter-footer h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.5rem;
+}
+
+/* Newsletter description styling */
+.newsletter-footer p {
+  margin: 0 0 20px 0;
+  color: #CBD5E1;
+  font-size: 0.95rem;
+}
+
+/* Flex layout for the email input and submit button */
+#newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Styling for the email input field */
+#email-input {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 5px;
+  width: 260px;
+  font-size: 1rem;
+}
+
+/* Styling for the newsletter subscribe button */
+#newsletter-form button {
+  padding: 10px 20px;
+  background-color: #C2410C;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Hover effect for the subscribe button */
+#newsletter-form button:hover {
+  background-color: #EA580C;
+}
+
+/* Styling for the JavaScript feedback message below the form */
+#feedback-msg {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
